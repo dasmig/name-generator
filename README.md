@@ -163,6 +163,7 @@ Tested with:
 | [device-generator](https://github.com/dasmig/device-generator) | Devices, browsers, user agents and IP addresses that fit together |
 | [email-generator](https://github.com/dasmig/email-generator) | Email addresses in each country's style |
 | [entity-generator](https://github.com/dasmig/entity-generator) | ECS-based entity generation |
+| [esports-team-name-generator](https://github.com/dasmig/esports-team-name-generator) | Fictional esports team names, tags and leagues, never a real team's |
 | [finance-generator](https://github.com/dasmig/finance-generator) | Bank accounts and payment cards in each country's form |
 | [id-generator](https://github.com/dasmig/id-generator) | National identity numbers, passports and identity cards that fit a person and a date |
 | [interest-generator](https://github.com/dasmig/interest-generator) | Religion, hobbies and favourite media by country, age and sex |
